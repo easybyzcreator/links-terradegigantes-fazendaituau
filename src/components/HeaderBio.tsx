@@ -15,7 +15,6 @@ import {
   ExternalLink,
 } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
-import { PWAInstallButton } from './PWAInstallButton';
 
 interface HeaderBioProps {
   onOpenAbout: () => void;
@@ -76,8 +75,7 @@ export const HeaderBio: React.FC<HeaderBioProps> = ({ onOpenAbout, onOpenMission
           />
         </a>
 
-        <div className="flex items-center gap-2">
-          <PWAInstallButton />
+        <div className="flex items-center">
           <button
             id="btn-hamburger-menu"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
